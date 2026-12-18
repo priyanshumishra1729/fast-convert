@@ -1,0 +1,389 @@
+
+.pdf-doc-page {
+  width: min(1100px, calc(100% - 40px));
+  margin: 48px auto;
+  color: #263445;
+}
+
+.pdf-doc-heading {
+  margin-bottom: 30px;
+}
+
+.pdf-doc-heading h1 {
+  margin: 0 0 9px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.pdf-doc-heading p {
+  margin: 0;
+  color: #687789;
+  font-size: 15px;
+}
+
+.pdf-doc-workspace {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.pdf-doc-upload {
+  min-height: 390px;
+  padding: 42px 24px;
+  border: 2px dashed #cbd5e1;
+  border-radius: 14px;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.pdf-doc-upload > svg {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.pdf-doc-upload h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.pdf-doc-upload.drag-active {
+  border-color: #3182ce;
+  background: #eff6ff;
+}
+
+.pdf-doc-or {
+  margin: 16px 0;
+  color: #94a3b8;
+}
+
+.pdf-doc-select-button,
+.pdf-doc-convert-button,
+.pdf-doc-download-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.pdf-doc-select-button {
+  padding: 13px 22px;
+}
+
+.pdf-doc-select-button:hover,
+.pdf-doc-convert-button:hover,
+.pdf-doc-download-button:hover {
+  background: #1d4ed8;
+}
+
+.pdf-doc-select-button:disabled,
+.pdf-doc-convert-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pdf-doc-limits {
+  margin: 24px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.pdf-doc-limits span {
+  margin: 0 8px;
+  color: #cbd5e1;
+}
+
+.pdf-doc-panel {
+  width: min(100%, 680px);
+  margin: 0 auto;
+  padding: 26px;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.pdf-doc-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.pdf-doc-panel-header h2 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.pdf-doc-remove-button,
+.pdf-doc-change-file {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pdf-doc-remove-button:hover {
+  color: #dc2626;
+}
+
+.pdf-doc-remove-button:disabled,
+.pdf-doc-change-file:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pdf-doc-file-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #f8fafc;
+}
+
+.pdf-doc-file-icon {
+  flex-shrink: 0;
+  color: #dc5555;
+}
+
+.pdf-doc-file-details {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pdf-doc-file-details strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.pdf-doc-file-details span,
+.pdf-doc-result-file span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.pdf-doc-file-check {
+  flex-shrink: 0;
+  color: #16a34a;
+}
+
+.pdf-doc-change-file {
+  margin-top: 13px;
+  padding: 5px 0;
+  color: #2563eb;
+}
+
+.pdf-doc-output-settings {
+  margin-top: 26px;
+}
+
+.pdf-doc-output-settings label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pdf-doc-filename-input {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.pdf-doc-filename-input:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.pdf-doc-filename-input input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px;
+  border: none;
+  outline: none;
+  color: #263445;
+  font-size: 14px;
+}
+
+.pdf-doc-filename-input input:disabled {
+  background: #f8fafc;
+}
+
+.pdf-doc-filename-input span {
+  padding: 12px;
+  border-left: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.pdf-doc-convert-button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+}
+
+.pdf-doc-processing-message {
+  margin: 12px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.pdf-doc-spin {
+  animation: pdf-doc-spin 1s linear infinite;
+}
+
+@keyframes pdf-doc-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.pdf-doc-error,
+.pdf-doc-validation-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 13px 15px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+.pdf-doc-error button,
+.pdf-doc-validation-error button {
+  display: inline-flex;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.pdf-doc-success {
+  margin-top: 24px;
+  padding: 19px;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  background: #f0fdf4;
+}
+
+.pdf-doc-success-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #15803d;
+}
+
+.pdf-doc-success-heading div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pdf-doc-success-heading strong {
+  font-size: 15px;
+}
+
+.pdf-doc-success-heading span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.pdf-doc-result-file {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 13px;
+  border: 1px solid #dcfce7;
+  border-radius: 8px;
+  background: white;
+  color: #2563eb;
+}
+
+.pdf-doc-result-file div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pdf-doc-result-file strong {
+  color: #263445;
+  font-size: 14px;
+}
+
+.pdf-doc-download-button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 13px;
+  background: #15803d;
+}
+
+.pdf-doc-download-button:hover {
+  background: #166534;
+}
+
+.pdf-doc-note {
+  margin-top: 20px;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .pdf-doc-page {
+    width: calc(100% - 28px);
+    margin: 30px auto;
+  }
+
+  .pdf-doc-heading h1 {
+    font-size: 26px;
+  }
+
+  .pdf-doc-upload {
+    min-height: 320px;
+    padding: 28px 16px;
+  }
+
+  .pdf-doc-upload h2 {
+    font-size: 18px;
+  }
+
+  .pdf-doc-panel {
+    padding: 18px;
+  }
+}

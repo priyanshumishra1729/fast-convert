@@ -1,0 +1,526 @@
+
+.compress-page {
+  width: min(1280px, calc(100% - 40px));
+  margin: 42px auto 70px;
+}
+
+.compress-heading {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.compress-heading-icon {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 14px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.compress-heading h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 750;
+  color: #172033;
+}
+
+.compress-heading p {
+  color: #64748b;
+  margin: 10px 0 0;
+  font-size: 15px;
+}
+
+.compress-workspace {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.compress-workspace.has-pdf {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+}
+
+.compress-upload-panel {
+  min-height: 410px;
+  padding: 48px 24px;
+  border: 2px dashed #cbd9ea;
+  border-radius: 20px;
+  background: #f8fbff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #2563eb;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.compress-upload-panel.drag-active {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.compress-upload-panel h2 {
+  color: #172033;
+  font-size: 22px;
+  margin: 22px 0 0;
+}
+
+.compress-or-text {
+  color: #94a3b8;
+  margin: 14px 0;
+}
+
+.compress-primary-button,
+.compress-action-button,
+.compress-download-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 11px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.compress-primary-button {
+  padding: 14px 24px;
+}
+
+.compress-primary-button:hover,
+.compress-action-button:hover,
+.compress-download-button:hover {
+  background: #1d4ed8;
+}
+
+.compress-primary-button:disabled,
+.compress-action-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.compress-file-limits {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 22px;
+}
+
+.compress-file-limits span {
+  margin: 0 8px;
+  color: #cbd5e1;
+}
+
+.compress-settings-panel {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.035);
+  min-width: 0;
+}
+
+.compress-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.compress-panel-header h2 {
+  margin: 0;
+  font-size: 19px;
+  color: #172033;
+}
+
+.compress-remove-button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.compress-remove-button:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.compress-source-file {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 15px;
+  color: #2563eb;
+  min-width: 0;
+}
+
+.compress-source-details {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.compress-source-details strong {
+  color: #172033;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compress-source-details span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.compress-file-check {
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.compress-level-section,
+.compress-output-settings {
+  margin-top: 25px;
+}
+
+.compress-level-section > label,
+.compress-output-settings > label {
+  display: block;
+  font-weight: 650;
+  font-size: 14px;
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+.compress-level-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.compress-level-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 9px;
+  min-height: 130px;
+  padding: 15px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+}
+
+.compress-level-card.active {
+  border-color: #2563eb;
+  background: #eff6ff;
+  box-shadow: 0 0 0 1px #2563eb;
+}
+
+.compress-level-card strong {
+  color: #172033;
+  font-size: 15px;
+}
+
+.compress-level-card span {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.compress-level-card small {
+  color: #15803d;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.compress-level-card:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.compress-filename-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  overflow: hidden;
+  padding-right: 12px;
+}
+
+.compress-filename-input input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 13px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.compress-filename-input span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.compress-error,
+.compress-validation-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 18px;
+  font-size: 13px;
+}
+
+.compress-error button,
+.compress-validation-error button {
+  display: flex;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.compress-action-button {
+  width: 100%;
+  min-height: 49px;
+  margin-top: 24px;
+}
+
+.compress-processing-message {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.compress-results {
+  margin-top: 24px;
+}
+
+.compress-success-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #16a34a;
+  border-radius: 12px;
+}
+
+.compress-success-heading div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.compress-success-heading strong {
+  font-size: 14px;
+  color: #166534;
+}
+
+.compress-success-heading span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.compress-size-comparison {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.compress-size-comparison div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 13px 10px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+.compress-size-comparison span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.compress-size-comparison strong {
+  color: #172033;
+  font-size: 14px;
+}
+
+.compress-savings {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  margin-top: 14px;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.compress-savings strong {
+  font-size: 25px;
+}
+
+.compress-savings span {
+  font-size: 13px;
+  color: #475569;
+}
+
+.compress-result-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.compress-preview-button,
+.compress-download-button {
+  min-height: 47px;
+}
+
+.compress-preview-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid #dbe3ed;
+  background: white;
+  color: #334155;
+  border-radius: 10px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.compress-preview-button:hover {
+  background: #f8fafc;
+}
+
+.compress-download-button {
+  font-size: 14px;
+}
+
+.compress-preview-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(15, 23, 42, 0.7);
+}
+
+.compress-preview-modal {
+  display: flex;
+  flex-direction: column;
+  width: min(1000px, 100%);
+  height: min(85vh, 850px);
+  overflow: hidden;
+  background: white;
+  border-radius: 14px;
+}
+
+.compress-preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.compress-preview-header strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compress-preview-header button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.compress-preview-frame {
+  flex: 1;
+  width: 100%;
+  border: none;
+}
+
+.compress-spin {
+  animation: compress-spin 1s linear infinite;
+}
+
+@keyframes compress-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 850px) {
+  .compress-workspace.has-pdf {
+    grid-template-columns: 1fr;
+  }
+
+  .compress-upload-panel {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 520px) {
+  .compress-page {
+    width: min(100% - 24px, 1280px);
+    margin-top: 28px;
+  }
+
+  .compress-heading h1 {
+    font-size: 27px;
+  }
+
+  .compress-settings-panel {
+    padding: 17px;
+  }
+
+  .compress-level-options {
+    grid-template-columns: 1fr;
+  }
+
+  .compress-level-card {
+    min-height: auto;
+  }
+
+  .compress-size-comparison {
+    grid-template-columns: 1fr;
+  }
+
+  .compress-result-actions {
+    grid-template-columns: 1fr;
+  }
+}

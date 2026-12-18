@@ -1,0 +1,140 @@
+
+.navbar {
+  width: 100%;
+  min-height: 76px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid #e8edf5;
+  background: #ffffff;
+  position: relative;
+  z-index: 20;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: #101b36;
+  white-space: nowrap;
+}
+
+.navbar-logo {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #1264e8;
+  color: #ffffff;
+}
+
+.navbar-brand-name {
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+
+.navbar-brand-name strong {
+  color: #1264e8;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.navbar-link {
+  text-decoration: none;
+  color: #526078;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navbar-link:hover {
+  background: #f2f6ff;
+  color: #1264e8;
+}
+
+.navbar-link.active {
+  background: #eaf2ff;
+  color: #1264e8;
+}
+
+.navbar-coming-soon {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 12px;
+  color: #94a0b3;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.navbar-coming-soon span {
+  padding: 3px 5px;
+  border-radius: 5px;
+  background: #f1f4f8;
+  color: #78869b;
+  font-size: 9px;
+  font-weight: 750;
+}
+
+@media (max-width: 1100px) {
+  .navbar {
+    padding: 14px 4%;
+    flex-wrap: wrap;
+  }
+
+  .navbar-links {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 0 8px;
+    gap: 4px;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .navbar-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .navbar-link,
+  .navbar-coming-soon {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    gap: 12px;
+  }
+
+  .navbar-brand-name {
+    font-size: 23px;
+  }
+
+  .navbar-logo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .navbar-link,
+  .navbar-coming-soon {
+    font-size: 12px;
+    padding: 9px;
+  }
+}
